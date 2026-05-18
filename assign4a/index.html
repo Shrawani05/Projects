@@ -5,41 +5,104 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
     <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
-    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script> 
     <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
 </head>
 <body>
 
-    <div data-role="page" id="home">
-        
+
+    <!-- LOGIN PAGE -->
+    <div data-role="page" id="loginPage">
+
         <div data-role="header">
-            <h1>Mobile Admin</h1>
+            <h1>Login Page</h1>
         </div>
 
-        <div data-role="main" class="ui-content">
-            <p>Welcome to the jQuery Mobile Dashboard.</p>
-            <a href="#details" class="ui-btn ui-btn-b">View Statistics</a>
-            <a href="#" class="ui-btn ui-corner-all">Manage Orders</a>
+        <div role="main" class="ui-content">
+
+            <form>
+
+                <label for="loginEmail">Email:</label>
+                <input type="email" id="loginEmail" placeholder="Enter Email">
+
+                <label for="loginPassword">Password:</label>
+                <input type="password" id="loginPassword" placeholder="Enter Password">
+
+                <a href="#" class="ui-btn ui-btn-b" id="loginBtn">
+                    Login
+                </a>
+
+                <a href="#registerPage" class="ui-btn ui-btn-inline">
+                    Go to Registration
+                </a>
+
+            </form>
+
         </div>
 
         <div data-role="footer">
-            <h4>&copy; 2026 Admin Panel</h4>
+            <h4>My Mobile Website</h4>
         </div>
+
     </div>
 
-    <div data-role="page" id="details">
+
+    <!-- REGISTRATION PAGE -->
+    <div data-role="page" id="registerPage">
+
         <div data-role="header">
-            <a href="#home" class="ui-btn ui-icon-home ui-btn-icon-left">Home</a>
-            <h1>Statistics</h1>
+            <h1>Registration Page</h1>
         </div>
-        <div data-role="main" class="ui-content">
-            <ul data-role="listview" data-inset="true">
-                <li>Total Sales: $10,000</li>
-                <li>Active Users: 450</li>
-                <li>Pending Tasks: 5</li>
-            </ul>
+
+        <div role="main" class="ui-content">
+
+            <form>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter Name">
+
+                <label for="regEmail">Email:</label>
+                <input type="email" id="regEmail" placeholder="Enter Email">
+
+                <label for="regPassword">Password:</label>
+                <input type="password" id="regPassword" placeholder="Create Password">
+
+                <a href="#" class="ui-btn ui-btn-b" id="registerBtn">
+                    Register
+                </a>
+
+                <a href="#loginPage" class="ui-btn ui-btn-inline">
+                    Back to Login
+                </a>
+
+            </form>
+
         </div>
+
+        <div data-role="footer">
+            <h4>Registration Form</h4>
+        </div>
+
     </div>
+
+
+    <!-- SCRIPT -->
+    <script>
+
+        $(document).ready(function(){
+
+            $("#loginBtn").click(function(){
+                alert("Login Successful!");
+            });
+
+            $("#registerBtn").click(function(){
+                alert("Registration Successful!");
+            });
+
+        });
+
+    </script>
 
 </body>
 </html>
